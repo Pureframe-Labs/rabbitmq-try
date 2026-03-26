@@ -1,0 +1,9 @@
+# Disable the default guest user for security
+loopback_users.guest = false
+
+# Resource Management (Safety limits)
+vm_memory_high_watermark.relative = 0.4
+disk_free_limit.relative = 1.0
+
+# Management UI Port
+management.tcp.port = 15672
